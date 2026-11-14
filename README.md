@@ -69,6 +69,13 @@
 
 <hr>
 
+<h3>👤 Logged-in Page with Username</h3>
+<p align="center">
+  <img src="asset/loggedin page.png" alt="Loggedin Page" width="850">
+</p>
+
+<hr>
+
 <h3>📝 Registration Page</h3>
 <p align="center">
   <img src="asset/regisration page.png" alt="Registration Page" width="850">
