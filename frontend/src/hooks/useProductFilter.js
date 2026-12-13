@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { useSearchParams } from "react-router-dom";
-import { fetchProducts } from "../store/actions";
+import { dashboardProductsAction, fetchProducts } from "../store/actions";
 
 const useProductFilter = () => {
     const [searchParams] = useSearchParams();
@@ -39,27 +39,27 @@ const useProductFilter = () => {
 };
 
 
-// export const useDashboardProductFilter = () => {
+export const useDashboardProductFilter = () => {
 
-//     const { user } = useSelector((state) => state.auth);
-//     const isAdmin = user && user?.roles?.includes("ROLE_ADMIN");
+    const { user } = useSelector((state) => state.auth);
+    const isAdmin = user && user?.roles?.includes("ROLE_ADMIN");
 
-//     const [searchParams] = useSearchParams();
-//     const dispatch = useDispatch();
+    const [searchParams] = useSearchParams();
+    const dispatch = useDispatch();
 
-//     useEffect(() => {
-//         const params = new URLSearchParams();
+    useEffect(() => {
+        const params = new URLSearchParams();
 
-//         const currentPage = searchParams.get("page")
-//             ? Number(searchParams.get("page"))
-//             : 1;
+        const currentPage = searchParams.get("page")
+            ? Number(searchParams.get("page"))
+            : 1;
 
-//         params.set("pageNumber", currentPage - 1);
+        params.set("pageNumber", currentPage - 1);
 
-//         const queryString = params.toString();
-//         dispatch(dashboardProductsAction(queryString, isAdmin));
+        const queryString = params.toString();
+        dispatch(dashboardProductsAction(queryString, isAdmin));
 
-//     }, [dispatch, searchParams]);
-// };
+    }, [dispatch, searchParams]);
+};
 
 export default useProductFilter;
