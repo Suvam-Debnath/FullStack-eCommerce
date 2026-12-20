@@ -71,7 +71,7 @@
 
 <h3>👤 Logged-in Page with Username</h3>
 <p align="center">
-  <img src="asset/loggedin page.png" alt="Loggedin Page" width="850">
+  <img src="asset/customer loggedin.png" alt="Loggedin Page" width="850">
 </p>
 
 <hr>
@@ -83,16 +83,16 @@
 
 <hr>
 
-<h3>🛍️ Product Catalog</h3>
+<h3>🛍️ Product Catalog and Categories</h3>
 <p align="center">
-  <img src="asset/products.png" alt="Product Catalog" width="850">
+  <img src="asset/products and categories.png" alt="Product Catalog" width="850">
 </p>
 
 <hr>
 
 <h3>🛒 Shopping Cart</h3>
 <p align="center">
-  <img src="asset/cart.png" alt="Shopping Cart" width="850">
+  <img src="asset/cart items.png" alt="Shopping Cart" width="850">
 </p>
 
 <hr>
@@ -115,6 +115,14 @@
 <p align="center">
   <img src="asset/payment method.png" alt="Payment Method" width="850">
 </p>
+
+<hr>
+
+<h3>💳 Payment Successful</h3>
+<p align="center">
+  <img src="asset/payment successful.png" alt="Payment Method" width="850">
+</p>
+
 
 
 <h2>🚀 Getting Started</h2>
